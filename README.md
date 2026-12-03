@@ -14,7 +14,7 @@ _One C core and GLES2 for the iPhone 4S on iOS 6, the iPhone, and the Mac_
 ![ANGLE](https://img.shields.io/badge/angle-metal-6d6d6d?style=for-the-badge)
 ![Cydia](https://img.shields.io/badge/cydia-6d83a2?style=for-the-badge)
 ![SideStore](https://img.shields.io/badge/sidestore-7a4fc4?style=for-the-badge)
-[![MIT licence](https://img.shields.io/badge/mit_licence-3a3f47?style=for-the-badge)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-3a3f47?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/fernstone?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/fernstone/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
@@ -270,7 +270,7 @@ If you find Fernstone useful, you can support its development here.
 
 ## Licence
 
-The code is under the MIT licence. See [LICENSE](LICENSE). The iPhone and
+The code is under the CC BY-NC 4.0 licence. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). The iPhone and
 Mac apps link MetalANGLE under the BSD licence of ANGLE, as
 [licenses/ANGLE.txt](licenses/ANGLE.txt) tells. Minecraft and its textures,
 font, and skins belong to Mojang.
